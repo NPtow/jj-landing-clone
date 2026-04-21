@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Inter Variable";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("/assets/fonts/e79c2b6cc46e.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Instrument Serif";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/fonts/5dfbfa675d12.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Instrument Serif";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/fonts/c972409298b3.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "kefirDemiBold";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/assets/fonts/17223c5e09a2.otf") format("opentype");
+}
+
+:root {
+  --font-heading: "Instrument Serif", Georgia, serif;
+  --font-body: "Inter Variable", system-ui, sans-serif;
+  --color-bg: hsl(60, 33%, 98%);
+  --color-fg: #111;
+  --color-accent: hsl(14, 100%, 65%);
+  --color-muted: hsl(40, 15%, 55%);
+  --color-pumice-100: hsl(40, 18%, 95%);
+  --color-pumice-200: hsl(40, 15%, 90%);
+}
+
+html {
+  font-family: var(--font-body);
+  color: var(--color-fg);
+  background: var(--color-bg);
+  -webkit-font-smoothing: antialiased;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
